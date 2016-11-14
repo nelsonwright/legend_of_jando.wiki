@@ -1,6 +1,6 @@
 ![hero man](http://www.nelsonwright.co.uk/game_project/web_images/hero_human.png) ![hero goose](http://www.nelsonwright.co.uk/game_project/web_images/hero_goose.png) ![hero chicken](http://www.nelsonwright.co.uk/game_project/web_images/hero_chicken.png)
 
-Welcome to the legend_of_jando wiki!
+Welcome to the Legend of Jando wiki!
 
 Feel free to write down any ideas, feature requests, or thoughts about this game.
 
