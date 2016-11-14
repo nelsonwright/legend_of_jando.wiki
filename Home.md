@@ -2,7 +2,7 @@
 
 Welcome to the Legend of Jando wiki!
 
-Feel free to write down any [ideas, feature requests, or thoughts](sdsds) about this game.
+Feel free to write down any [ideas, feature requests, or thoughts](https://github.com/nelsonwright/legend_of_jando/wiki/Ideas,-feature-requests,-thoughts) about this game.
 
 Also, if you've noticed any bugs, let me know!
 
