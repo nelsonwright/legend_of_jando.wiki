@@ -4,6 +4,8 @@ Welcome to the Legend of Jando wiki!
 
 Feel free to write down any [ideas, feature requests, or thoughts](https://github.com/nelsonwright/legend_of_jando/wiki/Ideas,-feature-requests,-thoughts) about this game.
 
+If you want to join me on making this game better, get in touch!
+
 Also, if you've noticed any bugs, let me know!
 
 Thanks,
